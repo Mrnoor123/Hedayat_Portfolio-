@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hedayat Portfolio - a static, responsive portfolio built with semantic HTML and modern CSS.">
+  <meta name="theme-color" content="#0b0d17">
+  <title>Hedayat Portfolio | Web Developer Intern</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Hedayat Portfolio home">
+        <span class="brand-mark">H</span>
+        <span class="brand-text">Hedayat <em>Portfolio</em></span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-check" aria-hidden="true">
+      <label for="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a class="nav-cta" href="#contact">Hire Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> Available for internships</p>
+          <h1>Hi, I'm <span class="gradient-text">Hedayat</span>.<br>I turn designs into <span class="underline">pixel-perfect</span> web pages.</h1>
+          <p class="lead">A young developer-in-the-making who loves clean semantic HTML, thoughtful CSS and layouts that feel just as good on a phone as on a widescreen monitor.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#projects">View My Work</a>
+            <a class="btn btn-ghost" href="#contact">Let's Talk</a>
+          </div>
+          <ul class="stats" aria-label="Quick facts">
+            <li><strong>10+</strong><span>Practice layouts</span></li>
+            <li><strong>3</strong><span>Breakpoints tested</span></li>
+            <li><strong>100%</strong><span>Semantic markup</span></li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Code preview">
+          <div class="window-bar"><i></i><i></i><i></i><span>portfolio.html</span></div>
+<pre><code><span class="c-tag">&lt;header&gt;</span>
+  <span class="c-tag">&lt;nav</span> <span class="c-attr">class</span>=<span class="c-str">"main-nav"</span><span class="c-tag">&gt;</span>
+    <span class="c-com">&lt;!-- clean &amp; accessible --&gt;</span>
+  <span class="c-tag">&lt;/nav&gt;</span>
+<span class="c-tag">&lt;/header&gt;</span>
+
+<span class="c-sel">.layout</span> {
+  <span class="c-attr">display</span>: <span class="c-str">grid</span>;
+  <span class="c-attr">gap</span>: <span class="c-str">2rem</span>;
+  <span class="c-attr">place-items</span>: <span class="c-str">center</span>;
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-visual" aria-hidden="true">
+          <div class="avatar"><span>H</span></div>
+          <div class="chip chip-1">HTML5</div>
+          <div class="chip chip-2">CSS3</div>
+          <div class="chip chip-3">Responsive</div>
+        </div>
+        <article class="about-copy">
+          <p class="section-tag">About Me</p>
+          <h2>Curious mind, careful craftsman</h2>
+          <p>I'm a web development intern who believes great websites start with great structure. I enjoy reading a wireframe, breaking it into headers, navigation, content blocks and footers, and then rebuilding it with clean, meaningful code.</p>
+          <p>My approach is simple: write semantic HTML first, style it with organised and reusable CSS, and then test it on every screen size until it feels right.</p>
+          <ul class="about-list">
+            <li><span>Focus</span> Front-end fundamentals</li>
+            <li><span>Learning</span> Flexbox, Grid, accessibility</li>
+            <li><span>Goal</span> Build products people enjoy using</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">Skills</p>
+          <h2>What I work with</h2>
+          <p>The toolkit I'm building during this internship.</p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="card skill">
+            <h3>HTML5</h3>
+            <p>Semantic structure, forms, accessibility attributes.</p>
+            <div class="bar" role="img" aria-label="HTML5 proficiency 90 percent"><span style="--level:90%"></span></div>
+          </article>
+          <article class="card skill">
+            <h3>CSS3</h3>
+            <p>Flexbox, Grid, variables, animations, media queries.</p>
+            <div class="bar" role="img" aria-label="CSS3 proficiency 85 percent"><span style="--level:85%"></span></div>
+          </article>
+          <article class="card skill">
+            <h3>Responsive Design</h3>
+            <p>Mobile-first thinking and fluid layouts.</p>
+            <div class="bar" role="img" aria-label="Responsive design proficiency 88 percent"><span style="--level:88%"></span></div>
+          </article>
+          <article class="card skill">
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control and clean commit habits.</p>
+            <div class="bar" role="img" aria-label="Git proficiency 70 percent"><span style="--level:70%"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">Projects</p>
+          <h2>Selected work</h2>
+          <p>Replace these with your own links as you build more.</p>
+        </header>
+
+        <div class="projects-grid">
+          <article class="card project">
+            <div class="thumb thumb-a" aria-hidden="true"></div>
+            <div class="project-body">
+              <h3>Wireframe to Web</h3>
+              <p>This very site: a wireframe translated into a responsive static page with HTML and CSS only.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>Grid</li></ul>
+              <a class="link-arrow" href="#home">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="thumb thumb-b" aria-hidden="true"></div>
+            <div class="project-body">
+              <h3>Landing Page Clone</h3>
+              <p>A pixel-accurate recreation of a modern product landing page with a fluid hero and pricing cards.</p>
+              <ul class="tags"><li>Flexbox</li><li>Media Queries</li></ul>
+              <a class="link-arrow" href="#projects">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="thumb thumb-c" aria-hidden="true"></div>
+            <div class="project-body">
+              <h3>Accessible Form Kit</h3>
+              <p>Reusable form components with clear labels, focus states and validation styling.</p>
+              <ul class="tags"><li>A11y</li><li>CSS Variables</li></ul>
+              <a class="link-arrow" href="#projects">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section id="journey" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">Journey</p>
+          <h2>My learning path</h2>
+        </header>
+
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12">Week 1</time>
+            <h3>Wireframes to Static Pages</h3>
+            <p>Analysing layouts, writing semantic HTML, styling with CSS and making everything responsive.</p>
+          </li>
+          <li>
+            <time datetime="2026">Next</time>
+            <h3>Interactivity with JavaScript</h3>
+            <p>Bringing pages to life with events, DOM manipulation and small widgets.</p>
+          </li>
+          <li>
+            <time datetime="2026">Goal</time>
+            <h3>Full-stack foundations</h3>
+            <p>Understanding how front-end connects with APIs and databases.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="section-tag">Contact</p>
+          <h2>Let's build something great</h2>
+          <p>Have an opportunity, a question or just want to say hi? Send a message and I'll get back to you soon.</p>
+          <ul class="contact-list">
+            <li><span>Email</span> <a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><span>GitHub</span> <a href="https://github.com/" rel="noopener">github.com/hedayat</a></li>
+            <li><span>Location</span> India</li>
+          </ul>
+        </div>
+
+        <form class="contact-form card" action="#" method="post">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="footer-brand">Hedayat <em>Portfolio</em></p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="copy">&copy; 2026 Hedayat Portfolio. Built with HTML &amp; CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
